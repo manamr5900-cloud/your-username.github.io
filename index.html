@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي الشخصي</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Tahoma', Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+    }
+    header {
+      background: rgba(0,0,0,0.4);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 14px;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #d1d5db;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #38bdf8;
+    }
+    section p {
+      text-align: center;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .gallery div {
+      background: rgba(255,255,255,0.1);
+      padding: 40px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    footer {
+      background: rgba(0,0,0,0.5);
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #9ca3af;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#about">عنّي</a>
+      <a href="#portfolio">أعمالي</a>
+      <a href="#contact">اتصال</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>مرحباً بكم في موقعي الشخصي</h1>
+    <p>أنا مطوّر ومصمّم مواقع. في هذه الصفحة ستتعرف على أعمالي ومشاريعي وطريقة التواصل معي.</p>
+  </section>
+
+  <section id="about">
+    <h2>عنّي</h2>
+    <p>اكتب هنا نبذة عن نفسك: من أنت، ماذا تقدم، وما الذي يميزك.</p>
+  </section>
+
+  <section id="portfolio">
+    <h2>أعمالي</h2>
+    <div class="gallery">
+      <div>📂 مشروع 1</div>
+      <div>📂 مشروع 2</div>
+      <div>📂 مشروع 3</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>اتصل بي</h2>
+    <p>يمكنك مراسلتي عبر البريد الإلكتروني أو وسائل التواصل الاجتماعي.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 جميع الحقوق محفوظة.</p>
+    <p>
+      <a href="#">فيسبوك</a> |
+      <a href="#">واتساب</a> |
+      <a href="#">جيت هب</a>
+    </p>
+  </footer>
+</body>
+</html>
